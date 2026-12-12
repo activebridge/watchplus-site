@@ -23,10 +23,10 @@ features:
   - { i: "📳", t: "In-tune buzz", d: "Feel it when you hit the note.", w: 3 }
   - { i: "⚙️", t: "Phone settings", d: "In-tune range, mic sensitivity, sharps or flats." }
   - { i: "🗣️", t: "Voice (Pro)", d: "Names the string and which way to turn." }
-  - { i: "🎻", t: "More tunings (Pro)", d: "Drop D, DADGAD, Open G and D, half-step down, ukulele, bass, violin." }
+  - { i: "🎻", t: "More tunings (Pro)", d: "Drop D, DADGAD, Open G and D, half-step down, ukulele, bass, violin, cello and chromatic." }
 plans:
   - { name: "Free", price: "$0", items: ["Standard guitar tuning (EADGBE)", "Auto string detection"] }
-  - { name: "Pro", price: "$2.99", per: "once", pro: true, items: ["Voice guidance", "Alternate tunings", "Ukulele, bass, violin", "A4 calibration"] }
+  - { name: "Pro", price: "$2.99", per: "once", pro: true, items: ["Voice guidance", "Alternate tunings", "Ukulele, bass, violin, cello", "Chromatic", "A4 calibration"] }
 faq:
   - { q: "Do I need my phone?", a: "Keep it nearby: the phone does the listening maths." }
 final: Play.

@@ -15,7 +15,7 @@ shots: 3
 chips: ["🔓 <span>Unlocked</span>", "🔑 Front door"]
 facts:
   - { v: "Bluetooth", k: "No Bridge, no internet" }
-  - { v: "1.0–4th gen", k: "Nuki Smart Lock" }
+  - { v: "1.0–5th gen", k: "Nuki Smart Lock, Ultra and Go" }
   - { v: "On-watch", k: "Keys stay on the watch" }
 features_title: Home, hands full, door opens.
 features:
@@ -23,6 +23,7 @@ features:
   - { i: "📍", t: "Nearest lock", d: "Opens on the nearest of your locks; swipe for the others.", w: 3 }
   - { i: "⚡", t: "Unlock on open", d: "Opening the app unlocks the nearest locked door." }
   - { i: "⚠️", t: "Clear status", d: "Shows a jam, no signal or a rejected key." }
+  - { i: "🧩", t: "Lock widget", d: "Unlock from the widget list without opening the app." }
   - { i: "⚙️", t: "Manage", d: "Rename, remove and reorder locks in the Zepp app." }
 steps:
   - { t: "Hold the button", d: "Hold the lock’s button for 5 seconds." }

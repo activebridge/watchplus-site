@@ -13,15 +13,18 @@ pro: Pro $2.99 once
 shots: 2
 chips: ["▶ POST /garage", "✅ <span>200</span> OK"]
 facts:
-  - { v: "1–4", k: "big buttons per screen" }
+  - { v: "Up to 8", k: "actions per ring, turned with the crown" }
   - { v: "Any method", k: "Headers and body included" }
   - { v: "Widgets", k: "Trigger from the watch face" }
 features_title: An API client for your wrist.
 features:
   - { i: "⚡", t: "Any request", d: "Any URL, any method, headers and a body. If it has an endpoint, you can hit it.", w: 4 }
-  - { i: "🔘", t: "Big buttons", d: "1 to 4 per screen, easy to hit on the move.", w: 2 }
+  - { i: "🎡", t: "Action Ring", d: "Up to 8 actions per ring; turn it with the crown.", w: 2 }
   - { i: "🧩", t: "Widget and cards", d: "Fire an action without opening the app." }
   - { i: "📋", t: "See the reply", d: "The status code and the response on screen." }
+  - { i: "🔗", t: "Chains", d: "Feed one response into the next request." }
+  - { i: "📥", t: "Import", d: "Postman collections or a cURL command." }
+  - { i: "🔘", t: "Buttons+ shortcuts", d: "Run an action from a button combo with Buttons+." }
   - { i: "⚙️", t: "Set up on your phone", d: "Build your actions in the Zepp app. No typing on the watch." }
 steps:
   - { t: "Add an action", d: "In the Zepp app, give it a name, a URL, a method, headers and a body." }

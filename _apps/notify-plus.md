@@ -12,7 +12,7 @@ title: Notifications that <em>answer back.</em>
 pitch: With ZNM on your Android phone, notifications land on the watch in their own screen. Reply, archive, snooze or dismiss, and your phone really does it.
 site: https://znm.ab.team
 site_label: znm.ab.team
-shots: 4
+shots: 7
 chips: ["💬 <span>Reply</span>", "✖️ Dismissed on the phone"]
 facts:
   - { v: "Android", k: "Works with the ZNM phone app" }
@@ -20,11 +20,14 @@ facts:
   - { v: "Quiet", k: "Silent in do-not-disturb and sleep" }
 features_title: Act on it from your wrist.
 features:
-  - { i: "💬", t: "Reply", d: "Answer with the replies your phone suggests.", w: 3 }
+  - { i: "💬", t: "Reply your way", d: "Quick replies, keyboard, voice or emoji.", w: 3 }
   - { i: "⚡", t: "App actions", d: "Archive, delete, mark as read: the buttons the app offers, on your watch.", w: 3 }
   - { i: "💤", t: "Snooze", d: "Back in 30 minutes." }
   - { i: "✖️", t: "Dismiss", d: "Clears it on the phone too, and marks it read." }
   - { i: "🖼️", t: "Pictures", d: "App icons, chat photos and link previews." }
+  - { i: "📥", t: "Inbox", d: "A full message page and your history; snooze, undo, swipe to clear." }
+  - { i: "🌙", t: "Quiet when you want", d: "In Do Not Disturb, sleep, off the wrist, or only when the phone is locked." }
+  - { i: "🎚️", t: "Your way", d: "Your vibration, sound, screen time and swipes." }
 steps:
   - { t: "Get ZNM", d: "Install ZNM from Google Play on your Android phone. Notify+ needs ZNM Pro." }
   - { t: "Install Notify+", d: "Install Notify+ on the watch from the Zepp app." }

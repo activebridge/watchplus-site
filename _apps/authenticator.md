@@ -10,7 +10,7 @@ title: 2FA codes, <em>no phone.</em>
 pitch: Your two-factor codes on the watch, fresh every 30 seconds. It works fully offline. The watch makes the codes from its own clock.
 zepp: 126613
 pro: Pro $2.99 once
-shots: 3
+shots: 2
 chips: ["🔐 New code every <span>30 s</span>", "✈️ Works offline"]
 facts:
   - { v: "Offline", k: "No phone and no internet to read a code" }
@@ -20,6 +20,8 @@ features_title: Log in without reaching for the phone.
 features:
   - { i: "⏱️", t: "Codes every 30 s", d: "Standard TOTP: the same codes your phone app shows, with a countdown.", w: 3 }
   - { i: "📥", t: "Bring your accounts", d: "Import a Google Authenticator export QR, QR screenshots, Aegis, 2FAS, andOTP or Raivo.", w: 3 }
+  - { i: "🔊", t: "Hear the code", d: "Tap a card or press the crown and the watch says it (watches with a speaker)." }
+  - { i: "⏳", t: "Red before it expires", d: "The digits turn red in the last seconds; crown and buttons move card by card." }
   - { i: "🧩", t: "Widget and shortcut", d: "Your codes one swipe from the watch face." }
   - { i: "🔎", t: "Search and order", d: "Find an account fast, put the important ones first, swipe to delete." }
   - { i: "💾", t: "Export (Pro)", d: "Back up your accounts as andOTP JSON, ready to import anywhere." }
