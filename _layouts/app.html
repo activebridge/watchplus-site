@@ -28,7 +28,7 @@ layout: default
         {% if app.site %}<a class="btn btn-ghost" href="{{ app.site }}">{{ app.site_label | default: "Website" }} ↗</a>{% endif %}
         {% if app.companion %}<a class="btn btn-ghost" href="{{ app.companion }}">{{ app.companion_label | default: "Web companion" }} ↗</a>{% endif %}
       </div>
-      <p class="price in" style="--i:5"><b>Free</b> to install{% if app.pro %} · <b>{{ app.pro }}</b>{% endif %}{% if app.zepp %} · In the Zepp app: Profile → App Store → “{{ app.store_name | default: app.name }}”{% endif %}</p>
+      <p class="price in" style="--i:5">{% if app.paid %}<b>Paid</b> on the Connect IQ store{% else %}<b>Free</b> to install{% endif %}{% if app.pro %} · <b>{{ app.pro }}</b>{% endif %}{% if app.zepp %} · In the Zepp app: Profile → App Store → “{{ app.store_name | default: app.name }}”{% endif %}</p>
     </div>
     {% if hn > 0 %}<div class="stage in" style="--i:2">
       <div class="shots">{% for i in (1..hn) %}<img src="{{ base }}{{ hp }}{{ i }}.webp" alt="{{ app.name }} screen {{ i }}" width="360" height="360"{% if i == 1 %} fetchpriority="high"{% else %} fetchpriority="low" loading="lazy"{% endif %} style="--i:{{ forloop.index0 }}">{% endfor %}</div>

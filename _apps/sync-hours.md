@@ -7,6 +7,7 @@ new: true
 accent: "#aceb8f"
 accent2: "#71e6f5"
 zepp: 175740
+garmin: 21168370-28de-4f12-9b24-c5a393c33925
 tagline: Shared working hours across time zones
 title: When is everyone <em>at work?</em>
 pitch: "Set your team’s locations and work schedules in Zepp. Your watch shows when everyone is available, how long it lasts, and the next 30-minute slot to meet."

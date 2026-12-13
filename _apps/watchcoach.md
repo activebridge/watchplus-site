@@ -7,6 +7,8 @@ new: true
 accent: "#ffdd20"
 accent2: "#ff8a3d"
 zepp: 177259
+garmin: 249bf8d0-07b0-42e1-a43d-071b8b1078c6
+garmin_name: Watch Coach
 site: https://watch.coach
 site_label: watch.coach
 tagline: Live heart rate for your coach

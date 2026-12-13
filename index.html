@@ -46,8 +46,8 @@ description: Tesla keys, 2FA codes, loyalty cards, referee timers, walkie-talkie
 <section class="sec wrap" id="faces">
   <div class="sec-head rise"><span class="kicker">Watch faces</span><h2 class="h2">Faces with a shortcut.</h2></div>
   {% for a in faces %}<a class="face rise" href="{{ a.url }}" style="--a:{{ a.accent }}">
-    <div><img class="fi" src="/assets/apps/{{ a.slug }}/icon.webp" alt="" width="64" height="64" loading="lazy" style="view-transition-name:icon-{{ a.slug }}"><h3>{{ a.name }}</h3><p>{{ a.pitch }}</p><div class="tags"><span class="tag">Amazfit</span>{% if a.garmin %}<span class="tag">Garmin · {{ a.garmin_name }}</span>{% endif %}<span class="tag">Free</span></div></div>
-    <div class="art"><img src="/assets/apps/{{ a.slug }}/face.webp" alt="{{ a.name }} on Amazfit" width="360" height="360" loading="lazy">{% if a.gshots %}<img src="/assets/apps/{{ a.slug }}/g1.webp" alt="{{ a.garmin_name }} on Garmin" width="480" height="637" loading="lazy">{% endif %}</div>
+    <div><img class="fi" src="/assets/apps/{{ a.slug }}/icon.webp" alt="" width="64" height="64" loading="lazy" style="view-transition-name:icon-{{ a.slug }}"><h3>{{ a.name }}</h3><p>{{ a.pitch }}</p><div class="tags">{% if a.zepp %}<span class="tag">Amazfit</span>{% endif %}{% if a.garmin %}<span class="tag">Garmin{% if a.garmin_name %} · {{ a.garmin_name }}{% endif %}</span>{% endif %}<span class="tag">{% if a.paid %}Paid{% else %}Free{% endif %}</span></div></div>
+    <div class="art">{% if a.zepp %}<img src="/assets/apps/{{ a.slug }}/face.webp" alt="{{ a.name }} on Amazfit" width="360" height="360" loading="lazy">{% endif %}{% if a.gshots %}<img src="/assets/apps/{{ a.slug }}/g1.webp" alt="{{ a.garmin_name }} on Garmin" width="480" height="637" loading="lazy">{% endif %}</div>
   </a>{% endfor %}
 </section>
 
