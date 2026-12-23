@@ -11,7 +11,7 @@ garmin: 3cf2a143-6d29-4801-ad02-b23585bba1a7
 tagline: Driver hours and HOS on your wrist
 title: Your hours, <em>on your wrist.</em>
 pitch: Pick your status and the watch counts down every driving and rest limit. For truck, bus and van drivers, under US hours of service or the EU 561/2006 rules.
-pro: Pro available
+pro: Pro $2.99 once
 shots: 7
 gshots: 4
 gsize: [400, 513]
@@ -31,7 +31,7 @@ features:
   - { i: "⏰", t: "Keep me awake (Pro)", d: "Reaction checks at the wheel. Miss one and a wake-up alarm goes off.", w: 3 }
 plans:
   - { name: "Free", price: "$0", items: ["Every driving and rest limit", "Alerts while the app is open", "Fatigue score and week"] }
-  - { name: "Pro", pro: true, items: ["Alerts with the app closed", "Keep me awake", "One payment"] }
+  - { name: "Pro", price: "$2.99", per: "once", pro: true, items: ["Alerts with the app closed", "Keep me awake", "One payment"] }
 faq:
   - { q: "Does it replace my ELD or tachograph?", a: "No. Rigster+ is a helper, not a logbook. Your ELD or tachograph is the record." }
   - { q: "Is Keep me awake a safety device?", a: "No, it is an alertness aid. If you're tired, stop and rest." }

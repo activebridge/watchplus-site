@@ -10,7 +10,7 @@ zepp: 178523
 tagline: Cheap electricity hours, on your wrist
 title: Know when power <em>is cheap.</em>
 pitch: The electricity spot price on your watch, with this hour's colour, green, yellow or red. See the day's bars and the cheapest hours to run the washing machine or charge the car.
-pro: Pro available
+pro: Pro $4.99 once
 shots: 4
 chips: ["⚡ <span>7.4</span> ct/kWh", "🟢 Cheap now"]
 facts:
@@ -27,7 +27,7 @@ features:
   - { i: "🧩", t: "Card and widget (Pro)", d: "The price without opening the app. Zepp OS 2 and newer." }
 plans:
   - { name: "Free", price: "$0", items: ["The price now", "This hour's colour", "7-day trial of everything"] }
-  - { name: "Pro", pro: true, items: ["Today's bars and tomorrow's prices", "Cheapest window", "Buzz alerts", "App card and widget"] }
+  - { name: "Pro", price: "$4.99", per: "once", pro: true, items: ["Today's bars and tomorrow's prices", "Cheapest window", "Buzz alerts", "App card and widget"] }
 faq:
   - { q: "Which markets?", a: "Germany and Luxembourg, Austria, the Netherlands, Belgium, France, Switzerland, Czechia, Poland, Hungary, North Italy, West Denmark (DK1), Sweden SE1–4, Norway NO1–5 and the UK Agile regions." }
   - { q: "Is this what I pay?", a: "No. It is the spot price; your bill also has your supplier's terms, taxes and grid fees." }

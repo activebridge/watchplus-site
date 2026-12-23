@@ -9,7 +9,7 @@ accent2: "#3fe08a"
 tagline: Control your WalkingPad from your watch
 title: The pad's remote, <em>on your wrist.</em>
 pitch: Start, stop and change the speed of your WalkingPad from your watch over Bluetooth, with live speed, time, distance and steps.
-pro: Pro available
+pro: Pro $3.99 once
 shots: 4
 chips: ["🚶 <span>3.0</span> km/h", "⏱️ Stage 2 of 6"]
 facts:
@@ -24,7 +24,7 @@ features:
   - { i: "🔒", t: "Pad settings (Pro)", d: "Top speed, starting speed and child lock, on pads that support them." }
 plans:
   - { name: "Free", price: "$0", items: ["3 walks", "Start, stop and speed", "Live numbers"] }
-  - { name: "Pro", pro: true, items: ["Unlimited walks", "Interval programs", "Daily and weekly totals", "Pad settings"] }
+  - { name: "Pro", price: "$3.99", per: "once", pro: true, items: ["Unlimited walks", "Interval programs", "Daily and weekly totals", "Pad settings"] }
 faq:
   - { q: "Which pads work?", a: "Compatible KingSmith WalkingPads. Pads with only the FTMS Bluetooth service aren't supported." }
   - { q: "Which watches?", a: "Zepp OS API 3.0 or later." }
