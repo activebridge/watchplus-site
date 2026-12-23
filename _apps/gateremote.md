@@ -3,7 +3,8 @@ name: GateRemote
 order: 57
 cat: tools
 kind: app
-soon: true
+new: true
+zepp: 178318
 accent: "#7cf3a0"
 accent2: "#ffb23f"
 tagline: Open your gate from your wrist

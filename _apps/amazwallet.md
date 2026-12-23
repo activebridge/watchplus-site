@@ -14,15 +14,16 @@ pro: Pro $2.99 once
 shots: 4
 chips: ["🛒 EAN-13 · <span>scanned</span>", "☀️ Full brightness"]
 facts:
-  - { v: "6 formats", k: "EAN-13, EAN-8, UPC-A, Code 39, Code 128, QR" }
+  - { v: "7 formats", k: "EAN-13, EAN-8, UPC-A, Code 39, Code 128, QR, PDF417" }
   - { v: "5 free", k: "cards; Pro for unlimited" }
   - { v: "No phone", k: "The cards live on the watch" }
 features_title: Your wallet, minus the wallet.
 features:
   - { i: "🏷️", t: "Codes that scan", d: "Barcodes drawn to the pixel and tested on real store scanners. Check digits are validated as you type.", w: 4 }
   - { i: "☀️", t: "Scanner mode", d: "Tap a card. It fills the screen at full brightness.", w: 2 }
-  - { i: "🎫", t: "Passes (Pro)", d: "Boarding passes and tickets as QR codes, from a .pkpass file or a screenshot of the pass." }
+  - { i: "🎫", t: "Passes (Pro)", d: "Boarding passes and tickets from a .pkpass file or a screenshot. PDF417 passes show in their original format on Amazfit." }
   - { i: "🎨", t: "Your cards, your colours", d: "Name, number, code type and colour, set in the Zepp app. They sync on their own." }
+  - { i: "🔘", t: "Buttons+ shortcuts", d: "Open a card with a button combo on Amazfit." }
   - { i: "🧩", t: "Widget", d: "A watch face widget and a card page one swipe away." }
 steps:
   - { t: "Add a card", d: "In AmazWallet’s settings in the Zepp app, type the number or scan it, then pick the code type and colour." }
@@ -33,9 +34,9 @@ plans:
   - { name: "Pro", price: "$2.99", per: "once", pro: true, items: ["Unlimited cards", "Boarding passes and tickets", "Backup"] }
 faq:
   - { q: "Will the scanner read my watch?", a: "Most till scanners read a watch screen fine. Tap the card to go full screen at full brightness. Some old laser scanners can’t read any screen." }
-  - { q: "Which codes does it support?", a: "EAN-13, EAN-8, UPC-A, Code 39, Code 128 and QR." }
+  - { q: "Which codes does it support?", a: "EAN-13, EAN-8, UPC-A, Code 39, Code 128 and QR, plus PDF417 passes on Amazfit." }
   - { q: "Can I add a card from a screenshot?", a: "Yes. When adding a card in the Zepp app, tap 📷 in the code field and pick a screenshot or photo of the barcode. The number and code type fill in for you." }
-  - { q: "How do passes work?", a: "With Pro, upload the .pkpass file or a screenshot of the pass in the Zepp app. The watch shows it as a scannable QR code." }
+  - { q: "How do passes work?", a: "With Pro, upload the .pkpass file or a screenshot of the pass in the Zepp app. The watch shows it as a scannable code: PDF417 passes in their original format, others as QR." }
   - { q: "What happens at 5 cards?", a: "You keep every card you have. Pro only lifts the limit on adding more." }
 final: Pay. Scan. Go.
 ---

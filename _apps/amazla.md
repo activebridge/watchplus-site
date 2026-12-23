@@ -14,7 +14,7 @@ site_label: amazla.app
 garmin: 0b68560b-0407-45db-9edc-1cc1246215da
 garmin_name: Amazla(Tesla)
 pro: Plans from $4.99/mo
-shots: 4
+shots: 5
 gshots: 4
 gsize: [454, 454]
 chips: ["🔋 Battery and range", "❄️ <span>Climate</span> on"]
@@ -29,8 +29,10 @@ features:
   - { i: "❄️", t: "Climate", d: "Climate on or off, defrost, seat heaters front and rear, heated steering wheel." }
   - { i: "🔌", t: "Charging", d: "Open or close the charge port, start or stop charging." }
   - { i: "😴", t: "Wake it", d: "Tap the car to wake it. A command sent to a sleeping car wakes it first, then goes through." }
-  - { i: "🧩", t: "Widgets", d: "Tesla, Control and Climate cards. Check or act without opening the app.", w: 3 }
-  - { i: "🔑", t: "Tesla’s own sign-in", d: "You sign in on Tesla’s own page. We never see your password.", w: 3 }
+  - { i: "📣", t: "Find it", d: "Flash the lights or honk (Amazfit)." }
+  - { i: "🔘", t: "Buttons+ shortcuts", d: "Car controls on a watch-button combo with Buttons+ (Amazfit)." }
+  - { i: "🧩", t: "Widgets", d: "Tesla, Control and Climate cards. Check or act without opening the app." }
+  - { i: "🔑", t: "Tesla’s own sign-in", d: "You sign in on Tesla’s own page. We never see your password.", w: 6 }
 steps:
   - { t: "Sign in", d: "In the Zepp app, open Amazla’s settings and sign in with your Tesla account." }
   - { t: "Add the virtual key", d: "Approve Amazla’s key in your car once. Tesla only takes commands signed by a key the car trusts." }

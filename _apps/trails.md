@@ -20,8 +20,11 @@ facts:
 features_title: Find it. Follow it.
 features:
   - { i: "🧭", t: "Nearby", d: "Hiking trails around you, nearest first. A new area can take a few minutes to load.", w: 3 }
-  - { i: "🗺️", t: "Trail map", d: "The trail drawn on the watch with your position and the way to its start.", w: 3 }
+  - { i: "🗺️", t: "Trail map", d: "The trail drawn on the watch with its climb, your position and the way to its start.", w: 3 }
   - { i: "🥾", t: "Follow", d: "How far is left, and a buzz when you leave the trail while the screen is awake." }
+  - { i: "🏃", t: "In your workout", d: "A data page in Hiking, Walking or Running workouts (API 3.6 and newer)." }
+  - { i: "📴", t: "Saved trails", d: "They work without the phone." }
+  - { i: "🌇", t: "Back before dark", d: "Walking time and sunset, with a warning before dark." }
   - { i: "🙅", t: "No account", d: "No ads, no sign-up." }
 plans:
   - { name: "Free", price: "$0", items: ["Nearby trails with length and difficulty"] }

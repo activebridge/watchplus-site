@@ -3,7 +3,9 @@ name: Ramadan+
 order: 59
 cat: life
 kind: app
-soon: true
+new: true
+zepp: 178324
+garmin: 8fe66fdb-a2c3-4724-a395-9d00da4411a0
 accent: "#f0b429"
 accent2: "#3fb68b"
 tagline: Fasting tracker for the whole year
@@ -11,6 +13,8 @@ title: Iftar, suhoor <em>and every fast.</em>
 pitch: A countdown to iftar and the end of suhoor for your city and method, a Hijri date you can shift a day, and a log of your fasts. Times are computed on the watch.
 pro: Pro $2.99 once
 shots: 5
+gshots: 5
+gsize: [400, 513]
 chips: ["🌙 Iftar in <span>1:12</span>", "✅ Fast marked"]
 facts:
   - { v: "9 methods", k: "Umm al-Qura, Diyanet, ISNA and more" }
@@ -29,5 +33,6 @@ plans:
 faq:
   - { q: "How are the times calculated?", a: "On the watch, from your city and the method you choose. You can change both in Settings." }
   - { q: "Does it need an account?", a: "No ads, no account." }
+  - { q: "Is it on Garmin?", a: "Yes, with its own Pro: one payment of $4.99. The Amazfit and Garmin apps have separate keys." }
 final: Ramadan Mubarak.
 ---

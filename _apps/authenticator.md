@@ -23,6 +23,7 @@ features:
   - { i: "🔊", t: "Hear the code", d: "Tap a card or press the crown and the watch says it (watches with a speaker)." }
   - { i: "⏳", t: "Red before it expires", d: "The digits turn red in the last seconds; crown and buttons move card by card." }
   - { i: "🧩", t: "Widget and shortcut", d: "Your codes one swipe from the watch face." }
+  - { i: "🔘", t: "Buttons+", d: "Open a code with a button press through Buttons+: big digits, read aloud on watches with a speaker." }
   - { i: "🔎", t: "Search and order", d: "Find an account fast, put the important ones first, swipe to delete." }
   - { i: "💾", t: "Export (Pro)", d: "Back up your accounts as andOTP JSON, ready to import anywhere." }
 steps:

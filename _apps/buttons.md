@@ -25,6 +25,7 @@ features:
   - { i: "📱", t: "Any app", d: "Your installed apps, plus the watch's own on newer watches." }
   - { i: "🏃", t: "Workouts and timers (Pro)", d: "Start any sport or a timer straight away." }
   - { i: "⚡", t: "Quick actions (Pro)", d: "Do Not Disturb, Theater mode, brightness, music." }
+  - { i: "📞", t: "Call a contact", d: "With a combo, on watches that make calls." }
   - { i: "🧩", t: "Widgets", d: "Your shortcuts on a widget and a shortcut card." }
 steps:
   - { t: "Set it as your shortcut", d: "Buttons+ › Settings › System shortcut: pick a button, then Buttons+." }

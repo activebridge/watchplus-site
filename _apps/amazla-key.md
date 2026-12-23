@@ -14,7 +14,7 @@ site_label: amazla.app
 garmin: 4571dbca-7c1e-4d04-9636-82ddb54283a6
 garmin_name: Tesla Key
 pro: Pro $9.99 once
-shots: 2
+shots: 5
 gshots: 4
 gsize: [480, 637]
 chips: ["🔓 Walk up, it opens", "📶 <span>Bluetooth</span>, no internet"]

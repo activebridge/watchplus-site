@@ -3,7 +3,8 @@ name: GPS Lap Timer
 order: 58
 cat: sport
 kind: app
-soon: true
+new: true
+zepp: 178384
 accent: "#d4ff3a"
 accent2: "#ff5a4f"
 tagline: Time laps hands-free with GPS

@@ -10,7 +10,7 @@ title: One tap. <em>Any API.</em>
 pitch: "Send HTTP requests from your watch. Set up an action once in the Zepp app, then fire it with a tap: open the garage, run a webhook, ping Home Assistant."
 zepp: 124128
 pro: Pro $2.99 once
-shots: 2
+shots: 4
 chips: ["▶ POST /garage", "✅ <span>200</span> OK"]
 facts:
   - { v: "Up to 8", k: "actions per ring, turned with the crown" }
@@ -23,6 +23,7 @@ features:
   - { i: "🧩", t: "Widget and cards", d: "Fire an action without opening the app." }
   - { i: "📋", t: "See the reply", d: "The status code and the response on screen." }
   - { i: "🔗", t: "Chains", d: "Feed one response into the next request." }
+  - { i: "🔑", t: "Saved values", d: "Keep a token from a reply and use it as {{name}} in later requests." }
   - { i: "📥", t: "Import", d: "Postman collections or a cURL command." }
   - { i: "🔘", t: "Buttons+ shortcuts", d: "Run an action from a button combo with Buttons+." }
   - { i: "⚙️", t: "Set up on your phone", d: "Build your actions in the Zepp app. No typing on the watch." }

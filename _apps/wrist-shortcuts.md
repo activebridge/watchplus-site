@@ -3,7 +3,8 @@ name: Wrist Shortcuts
 order: 60
 cat: tools
 kind: app
-soon: true
+new: true
+zepp: 178513
 accent: "#ff9f2e"
 accent2: "#3b8bff"
 tagline: Run iPhone Shortcuts from your wrist

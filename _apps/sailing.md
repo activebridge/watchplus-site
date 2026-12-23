@@ -3,7 +3,8 @@ name: Sailing+
 order: 56
 cat: sport
 kind: app
-soon: true
+new: true
+zepp: 178319
 accent: "#2e8bff"
 accent2: "#ffd23f"
 tagline: Speed, course and MOB on your wrist
